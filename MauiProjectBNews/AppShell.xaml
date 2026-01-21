@@ -8,9 +8,18 @@
     Shell.FlyoutBehavior="Flyout"
     Title="MauiProjectBNews">
     
-    <ShellContent
+    <!--<ShellContent
         Title="Maui hello"
         ContentTemplate="{DataTemplate local:MainPage}"
-        Route="mauihello" />
+        Route="mauihello" />-->
+
+    <ShellContent
+        Title="About"
+        ContentTemplate="{DataTemplate views:AboutPage}"
+        Route="aboutpage" />
+
+    <!--<ShellContent
+        ContentTemplate="{DataTemplate views:ArticleView}"
+        Route="articleview" />-->
 
 </Shell>
